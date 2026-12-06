@@ -1,0 +1,4 @@
+po_number,supplier_code,po_date,currency,line_number,item_code,description,ordered_quantity,unit_price,line_total,status
+PO-5001,SUP-01,2026-11-20,INR,1,STEEL-01,Steel coil,100,1250.00,125000.00,OPEN
+PO-5002,SUP-02,2026-11-21,INR,1,BOLT-10,Industrial bolts,120,12.00,1440.00,OPEN
+PO-5003,SUP-03,2026-11-22,INR,1,VALVE-02,Industrial valve,10,500.00,5000.00,OPEN

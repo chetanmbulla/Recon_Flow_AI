@@ -1,0 +1,4 @@
+grn_number,po_number,receipt_date,line_number,item_code,accepted_quantity,rejected_quantity,status
+GRN-9001,PO-5001,2026-11-28,1,STEEL-01,100,0,POSTED
+GRN-9002,PO-5002,2026-11-29,1,BOLT-10,90,0,POSTED
+GRN-9003,PO-5003,2026-11-30,1,VALVE-02,10,0,POSTED

@@ -1,0 +1,5 @@
+invoice_number,supplier_code,invoice_date,po_number,currency,line_number,item_code,description,quantity,unit_price,tax_amount,line_total
+INV-1001,SUP-01,2026-12-01,PO-5001,INR,1,STEEL-01,Steel coil,100,1250.00,22500.00,125000.00
+INV-1002,SUP-02,2026-12-02,PO-5002,INR,1,BOLT-10,Industrial bolts,100,12.00,216.00,1200.00
+INV-1003,SUP-03,2026-12-03,PO-5003,INR,1,VALVE-02,Industrial valve,10,540.00,972.00,5400.00
+INV-1004,SUP-01,2026-12-01,PO-5001,INR,1,STEEL-01,Steel coil,100,1250.00,22500.00,125000.00
